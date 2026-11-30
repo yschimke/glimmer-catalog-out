@@ -4,7 +4,7 @@
   "direction": "design-led",
   "status": "warn",
   "blocked": false,
-  "cacheKey": "7c2492423781b0560f88a60905e2313ba9127a530452a3ef2745e0f1e4341640",
+  "cacheKey": "bb04a5c587732190670ae49c05f653ce6f4b156deaff580ab8bd642abb0deef9",
   "entries": [
     {
       "code": "catalog/src/main/kotlin/ee/schimke/m3catalog/glimmer/ButtonGroups.kt#ButtonGroupSticker",
