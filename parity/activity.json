@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-02T05:54:22.444Z",
+  "generatedAt": "2026-12-02T10:03:23.058Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "6b71118c8019bf8cf1acff8875c749aaf64b202a",
+        "subject": "chore(deps): update Glimmer CMP port to Compose Multiplatform 1.13.0 (cmp02) (#93)",
+        "at": "2026-12-02T09:55:39Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "7da6e8f8725fc5de515dbdd93b7673e935cba015",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.0 (#92)",
