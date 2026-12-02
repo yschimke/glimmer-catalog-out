@@ -1,0 +1,222 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ee.schimke.glimmercmp",
+    "module": "glimmer",
+    "version": "1.0.0-alpha20-cmp02",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.animation",
+          "module": "animation",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "glimmer-metadata-1.0.0-alpha20-cmp02.jar",
+          "url": "glimmer-1.0.0-alpha20-cmp02.jar",
+          "size": 74493,
+          "sha512": "bfeca2bf605323e9947848492b24bcc1978a217d9b147faccd32d134a4296f9016dd9c4c30b81723f9af72b80e9c4fc611f602eeefe4568a91c70d3551f5e2b7",
+          "sha256": "e6172e550b61fef24c8a79978ab964b3f9e3597e574511f7bda0b1b8c871ee9e",
+          "sha1": "be2cea95ca5903ecdb9ae7c4680bbfd55637e27a",
+          "md5": "cd5d50f3bec8a5776d29e43b482ba2cb"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "glimmer-kotlin-1.0.0-alpha20-cmp02-sources.jar",
+          "url": "glimmer-1.0.0-alpha20-cmp02-sources.jar",
+          "size": 191747,
+          "sha512": "8be829d82c1f7d99eb969c1e7436d9a435a629d07458e071a73797e256e858cc74ba2349788ef9a2ad0cf16bed54f2a7bebfe0619c41d39a45f9c8cd470d203c",
+          "sha256": "15f8ac759633f54b895b5340d59cdcd2487da9b0c0a3caaa58919fa22558c3eb",
+          "sha1": "b17396d99bc22939026208194ecc01c7ae95e066",
+          "md5": "cea57792e04d31feea669be12b6e8ccc"
+        }
+      ]
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../glimmer-jvm/1.0.0-alpha20-cmp02/glimmer-jvm-1.0.0-alpha20-cmp02.module",
+        "group": "ee.schimke.glimmercmp",
+        "module": "glimmer-jvm",
+        "version": "1.0.0-alpha20-cmp02"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../glimmer-jvm/1.0.0-alpha20-cmp02/glimmer-jvm-1.0.0-alpha20-cmp02.module",
+        "group": "ee.schimke.glimmercmp",
+        "module": "glimmer-jvm",
+        "version": "1.0.0-alpha20-cmp02"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../glimmer-jvm/1.0.0-alpha20-cmp02/glimmer-jvm-1.0.0-alpha20-cmp02.module",
+        "group": "ee.schimke.glimmercmp",
+        "module": "glimmer-jvm",
+        "version": "1.0.0-alpha20-cmp02"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../glimmer-wasm-js/1.0.0-alpha20-cmp02/glimmer-wasm-js-1.0.0-alpha20-cmp02.module",
+        "group": "ee.schimke.glimmercmp",
+        "module": "glimmer-wasm-js",
+        "version": "1.0.0-alpha20-cmp02"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../glimmer-wasm-js/1.0.0-alpha20-cmp02/glimmer-wasm-js-1.0.0-alpha20-cmp02.module",
+        "group": "ee.schimke.glimmercmp",
+        "module": "glimmer-wasm-js",
+        "version": "1.0.0-alpha20-cmp02"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../glimmer-wasm-js/1.0.0-alpha20-cmp02/glimmer-wasm-js-1.0.0-alpha20-cmp02.module",
+        "group": "ee.schimke.glimmercmp",
+        "module": "glimmer-wasm-js",
+        "version": "1.0.0-alpha20-cmp02"
+      }
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../glimmer-wasm-js/1.0.0-alpha20-cmp02/glimmer-wasm-js-1.0.0-alpha20-cmp02.module",
+        "group": "ee.schimke.glimmercmp",
+        "module": "glimmer-wasm-js",
+        "version": "1.0.0-alpha20-cmp02"
+      }
+    }
+  ]
+}
