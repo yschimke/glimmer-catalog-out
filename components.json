@@ -5091,6 +5091,254 @@
             ]
         },
         {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.LinearProgressIndicatorKt.LinearProgressIndicator",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.LinearProgressIndicatorKt",
+                "callable": "androidx.xr.glimmer.LinearProgressIndicator",
+                "name": "LinearProgressIndicator",
+                "origin": "LIBRARY",
+                "jvmName": null,
+                "descriptor": null,
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [
+                {
+                    "name": "progress",
+                    "type": "() -> Float",
+                    "typeFqn": "kotlin.Function0",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": "kotlin.Float"
+                },
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "color",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "trackColor",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "gapSize",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "overloads collided under this canonical id, so no single call site identifies one",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": true,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.LinearWavyProgressIndicatorKt.LinearWavyProgressIndicator",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.LinearWavyProgressIndicatorKt",
+                "callable": "androidx.xr.glimmer.LinearWavyProgressIndicator",
+                "name": "LinearWavyProgressIndicator",
+                "origin": "LIBRARY",
+                "jvmName": null,
+                "descriptor": null,
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [
+                {
+                    "name": "progress",
+                    "type": "() -> Float",
+                    "typeFqn": "kotlin.Function0",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": "kotlin.Float"
+                },
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "color",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "trackColor",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "strokeWidth",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "gapSize",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "wavelength",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "overloads collided under this canonical id, so no single call site identifies one",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": true,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
             "canonicalId": "samples-catalog/androidx.xr.glimmer.ListItemKt.ListItem",
             "componentIds": [],
             "symbol": {
@@ -10358,6 +10606,194 @@
                 "call": "OnIndirectPointerGestureSampleUsage()",
                 "imports": [
                     "androidx.xr.glimmer.samples.OnIndirectPointerGestureSampleUsage"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.IndeterminateLinearProgressIndicatorSample",
+                "name": "IndeterminateLinearProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "IndeterminateLinearProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "IndeterminateLinearProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.IndeterminateLinearProgressIndicatorSample"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearWavyProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.IndeterminateLinearWavyProgressIndicatorSample",
+                "name": "IndeterminateLinearWavyProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "IndeterminateLinearWavyProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "IndeterminateLinearWavyProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.IndeterminateLinearWavyProgressIndicatorSample"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.LinearProgressIndicatorSample",
+                "name": "LinearProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "LinearProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "LinearProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.LinearProgressIndicatorSample"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.LinearWavyProgressIndicatorSample",
+                "name": "LinearWavyProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "LinearWavyProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "LinearWavyProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.LinearWavyProgressIndicatorSample"
                 ],
                 "refusedReason": null,
                 "requiredOptIns": [],

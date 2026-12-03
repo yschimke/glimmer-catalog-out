@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-02T10:03:23.058Z",
+  "generatedAt": "2026-12-03T09:07:56.770Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "88c16cb31fc9829aac0d5f748e77f2ebef515deb",
+        "subject": "fix(deps): update glimmer to 1.0.0-alpha23 and compileSdk to 37.2 (#97)",
+        "at": "2026-12-03T09:00:16Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "0848d2d526fe66ffcc20d198cd648f9d18dba6f2",
+        "subject": "chore(deps): update Glimmer CMP port to 1.0.0-alpha23 (cmp01) (#94)",
+        "at": "2026-12-03T07:00:14Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "6b71118c8019bf8cf1acff8875c749aaf64b202a",
         "subject": "chore(deps): update Glimmer CMP port to Compose Multiplatform 1.13.0 (cmp02) (#93)",

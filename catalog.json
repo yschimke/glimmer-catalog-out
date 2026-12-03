@@ -3682,6 +3682,170 @@
       "sourceFunction": "OnIndirectPointerGestureSampleUsagePreview"
     },
     {
+      "componentId": "LinearProgressIndicator/LinearProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/linearprogressindicator-linearprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 360,
+          "height": 6,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/linearprogressindicator-linearprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-linearprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": -10,
+            "width": 360,
+            "height": 26
+          },
+          "padding": {
+            "start": 0,
+            "top": 10,
+            "end": 0,
+            "bottom": 10
+          }
+        }
+      ],
+      "group": "LinearProgressIndicator",
+      "caption": "`LinearProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/linearprogressindicator-linearprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 62,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "LinearProgressIndicatorPreview"
+    },
+    {
+      "componentId": "LinearProgressIndicator/IndeterminateLinearProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/linearprogressindicator-indeterminatelinearprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 360,
+          "height": 6,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/linearprogressindicator-indeterminatelinearprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-indeterminatelinearprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": -10,
+            "width": 360,
+            "height": 26
+          },
+          "padding": {
+            "start": 0,
+            "top": 10,
+            "end": 0,
+            "bottom": 10
+          }
+        }
+      ],
+      "group": "LinearProgressIndicator",
+      "caption": "`IndeterminateLinearProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/linearprogressindicator-indeterminatelinearprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 68,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "IndeterminateLinearProgressIndicatorPreview"
+    },
+    {
+      "componentId": "LinearProgressIndicator/LinearWavyProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/linearprogressindicator-linearwavyprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 360,
+          "height": 12,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/linearprogressindicator-linearwavyprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-linearwavyprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": -10,
+            "width": 360,
+            "height": 32
+          },
+          "padding": {
+            "start": 0,
+            "top": 10,
+            "end": 0,
+            "bottom": 10
+          }
+        }
+      ],
+      "group": "LinearProgressIndicator",
+      "caption": "`LinearWavyProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/linearprogressindicator-linearwavyprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 74,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "LinearWavyProgressIndicatorPreview"
+    },
+    {
+      "componentId": "LinearProgressIndicator/IndeterminateLinearWavyProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/linearprogressindicator-indeterminatelinearwavyprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 360,
+          "height": 12,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/linearprogressindicator-indeterminatelinearwavyprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearWavyProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-indeterminatelinearwavyprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [
+        {
+          "bounds": {
+            "x": 0,
+            "y": -10,
+            "width": 360,
+            "height": 32
+          },
+          "padding": {
+            "start": 0,
+            "top": 10,
+            "end": 0,
+            "bottom": 10
+          }
+        }
+      ],
+      "group": "LinearProgressIndicator",
+      "caption": "`IndeterminateLinearWavyProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/linearprogressindicator-indeterminatelinearwavyprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 80,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "IndeterminateLinearWavyProgressIndicatorPreview"
+    },
+    {
       "componentId": "ListItem/ListItemSample",
       "images": [
         {
@@ -5173,7 +5337,8 @@
           "height": 32,
           "livePreview": "https://preview.coo.ee/glimmer-samples/p/voiceinputindicator-voiceinputindicatorsampleusage__ideal__default",
           "previewId": "ee.schimke.m3catalog.glimmersamples.VoiceInputIndicatorSamplePreviewsKt.VoiceInputIndicatorSampleUsagePreview",
-          "density": 1
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/voiceinputindicator-voiceinputindicatorsampleusage__ideal__default.svg"
         }
       ],
       "greenlines": [],
@@ -5198,7 +5363,7 @@
     "androidx.xr.glimmer:glimmer"
   ],
   "renderer": "compose-preview 2.68.6",
-  "generatedAt": "2026-12-02T10:02:59.515Z",
+  "generatedAt": "2026-12-03T09:07:29.589Z",
   "display": {
     "surface": "dark",
     "role": "samples"

@@ -48,15 +48,15 @@ customising the live render are two ends of one workflow.
 
 | | |
 | --- | --- |
-| Components | **72** |
-| Rendered images (PNG) | **72** |
-| Editable wireframes (SVG) | **72** |
-| Editable design vectors (figma-svg) | **72** |
+| Components | **76** |
+| Rendered images (PNG) | **76** |
+| Editable wireframes (SVG) | **76** |
+| Editable design vectors (figma-svg) | **76** |
 | Components with a11y greenlines | **29** |
 | Library | `androidx.xr.glimmer:glimmer` |
 | Renderer | compose-preview 2.68.6 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-02 |
+| Generated | 2026-12-03 |
 
 ## Components by group
 
@@ -67,6 +67,7 @@ customising the live render are two ends of one workflow.
 | ListItem | 9 |
 | ToggleButton | 5 |
 | GlimmerPager | 4 |
+| LinearProgressIndicator | 4 |
 | Surface | 4 |
 | TitleChip | 3 |
 | AlertDialog | 2 |

@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":samples-catalog"
   },
-  "generatedAt": "2026-12-02T10:03:06.590Z",
+  "generatedAt": "2026-12-03T09:07:38.332Z",
   "mappings": [
     {
       "componentId": "AlertDialog/AlertDialogSample",
@@ -634,6 +634,62 @@
       "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/indirectpointergesture-onindirectpointergesturesampleusage__ideal__default.svg"
     },
     {
+      "componentId": "LinearProgressIndicator/LinearProgressIndicatorSample",
+      "figmaLayerName": "LinearProgressIndicator/LinearProgressIndicatorSample",
+      "componentName": "LinearProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "LinearProgressIndicatorPreview",
+      "codeSnippet": "LinearProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.LinearProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-linearprogressindicatorsample__ideal__default.svg"
+    },
+    {
+      "componentId": "LinearProgressIndicator/IndeterminateLinearProgressIndicatorSample",
+      "figmaLayerName": "LinearProgressIndicator/IndeterminateLinearProgressIndicatorSample",
+      "componentName": "IndeterminateLinearProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "IndeterminateLinearProgressIndicatorPreview",
+      "codeSnippet": "IndeterminateLinearProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.IndeterminateLinearProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-indeterminatelinearprogressindicatorsample__ideal__default.svg"
+    },
+    {
+      "componentId": "LinearProgressIndicator/LinearWavyProgressIndicatorSample",
+      "figmaLayerName": "LinearProgressIndicator/LinearWavyProgressIndicatorSample",
+      "componentName": "LinearWavyProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "LinearWavyProgressIndicatorPreview",
+      "codeSnippet": "LinearWavyProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.LinearWavyProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-linearwavyprogressindicatorsample__ideal__default.svg"
+    },
+    {
+      "componentId": "LinearProgressIndicator/IndeterminateLinearWavyProgressIndicatorSample",
+      "figmaLayerName": "LinearProgressIndicator/IndeterminateLinearWavyProgressIndicatorSample",
+      "componentName": "IndeterminateLinearWavyProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "IndeterminateLinearWavyProgressIndicatorPreview",
+      "codeSnippet": "IndeterminateLinearWavyProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.IndeterminateLinearWavyProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/linearprogressindicator-indeterminatelinearwavyprogressindicatorsample__ideal__default.svg"
+    },
+    {
       "componentId": "ListItem/ListItemSample",
       "figmaLayerName": "ListItem/ListItemSample",
       "componentName": "ListItemSample",
@@ -983,7 +1039,7 @@
       "imports": [
         "import androidx.xr.glimmer.samples.VoiceInputIndicatorSampleUsage"
       ],
-      "figmaSvg": "figma/voiceinputindicator-voiceinputindicatorsampleusage.svg"
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/voiceinputindicator-voiceinputindicatorsampleusage__ideal__default.svg"
     }
   ]
 }
