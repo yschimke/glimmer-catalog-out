@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
+    "generatedFrom": "68c4864b29c8fd03e53642a42b6625e80f009624",
     "previews": {
         "catalog/ee.schimke.m3catalog.glimmer.ButtonGroupsKt.ButtonGroupSticker": {
             "path": "renders/catalog/ButtonGroupSticker-bf99a803.png",
@@ -81,6 +81,13 @@
             "path": "renders/catalog/ButtonGroupSticker_VARIANT_cell_type_button_set_length_3_focus_middle_40000116_6-b6f790d9.png",
             "versions": [
                 {
+                    "blob": "ab07e24cf105065c9f4758503ad702e62eb00c93",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                },
+                {
                     "blob": "d44d99ddffcfed03228ac8c402196440c57d0f90",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
                     "date": "2026-11-21T13:09:36Z",
@@ -88,7 +95,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -111,6 +118,13 @@
             "path": "renders/catalog/ButtonGroupSticker_VARIANT_cell_type_toggle_set_length_2_focus_middle_40000116_6-88433e6a.png",
             "versions": [
                 {
+                    "blob": "b78b7f310d25dc1dd6e7f7232171c500f29efe55",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                },
+                {
                     "blob": "00fe54c5da6f15db2785ce5aed6d31a8e9374559",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
                     "date": "2026-11-21T13:09:36Z",
@@ -118,7 +132,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -1898,6 +1912,13 @@
             "path": "renders/samples-catalog/GlimmerHorizontalPagerSamplePreview-5eeb5626.png",
             "versions": [
                 {
+                    "blob": "29e73196891a6d9b0c742e8715a45ab96f563d3d",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                },
+                {
                     "blob": "f89b2836c79fd9838f40143bce31d03a6d0e99ad",
                     "commit": "f0ff9307fb4e82f0dda4fc6e3e5c3cdb64660391",
                     "date": "2026-11-21T10:37:15Z",
@@ -1919,7 +1940,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 3,
+            "observations": 4,
             "unstable": false,
             "flapCount": 0
         },
@@ -2032,6 +2053,66 @@
                 }
             ],
             "observations": 2,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/IndeterminateLinearProgressIndicatorPreview-50bec31f.png",
+            "versions": [
+                {
+                    "blob": "723e79e3913720f8f6a98aa76063df31b9e8751b",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearWavyProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/IndeterminateLinearWavyProgressIndicatorPreview-4f28044b.png",
+            "versions": [
+                {
+                    "blob": "3beb5c7683ca9481a5b281dc7090a7f2c4e214fb",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/LinearProgressIndicatorPreview-bda2902a.png",
+            "versions": [
+                {
+                    "blob": "22b0ef4957118709031fec89b0b85a9591ede9d0",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/LinearWavyProgressIndicatorPreview-2f316a92.png",
+            "versions": [
+                {
+                    "blob": "dbd28851b6e363d347e0be1955f4a2f07e98fead",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
             "unstable": false,
             "flapCount": 0
         },
@@ -2728,6 +2809,13 @@
             "path": "renders/samples-catalog/GlimmerPagerStateAnimateScrollToPageSamplePreview-4a421202.png",
             "versions": [
                 {
+                    "blob": "b5eccfe324f8fe725a9e18b31680d62aa1cb3c22",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                },
+                {
                     "blob": "d7109b1f20b9ddec8a826eb763d6993f916ea25a",
                     "commit": "31adad53c41f2865429d4182629d289881a4a75e",
                     "date": "2026-11-01T08:24:58Z",
@@ -2742,7 +2830,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -2750,6 +2838,13 @@
             "path": "renders/samples-catalog/GlimmerPagerStateCustomAnimateScrollToPageSamplePreview-510f4944.png",
             "versions": [
                 {
+                    "blob": "b5eccfe324f8fe725a9e18b31680d62aa1cb3c22",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                },
+                {
                     "blob": "d7109b1f20b9ddec8a826eb763d6993f916ea25a",
                     "commit": "31adad53c41f2865429d4182629d289881a4a75e",
                     "date": "2026-11-01T08:24:58Z",
@@ -2764,7 +2859,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -2772,6 +2867,13 @@
             "path": "renders/samples-catalog/GlimmerPagerStateScrollToPageSamplePreview-692dcd29.png",
             "versions": [
                 {
+                    "blob": "b5eccfe324f8fe725a9e18b31680d62aa1cb3c22",
+                    "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
+                    "date": "2026-12-03T09:04:39Z",
+                    "sourceSha": "88c16cb3",
+                    "commits": 1
+                },
+                {
                     "blob": "d7109b1f20b9ddec8a826eb763d6993f916ea25a",
                     "commit": "31adad53c41f2865429d4182629d289881a4a75e",
                     "date": "2026-11-01T08:24:58Z",
@@ -2786,7 +2888,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
