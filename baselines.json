@@ -44,7 +44,7 @@
     "functionName": "ButtonGroupSticker",
     "module": "catalog",
     "renderBasename": "ButtonGroupSticker_VARIANT_cell_type_button_set_length_3_focus_middle_40000116_6-b6f790d9.png",
-    "sha256": "5dacc8ce772c6104307594b04f047f3d99d09d529e57bf77f906c98c8c734ca0",
+    "sha256": "9ef0872c191d0ce43e6e69a208fe5f67d1baa804e8378973e34507f06b8616e5",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/ButtonGroups.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonGroupsKt.ButtonGroupSticker_VARIANT_cell-type-toggle-set-length-2-focus-end-40000116-6543": {
@@ -60,7 +60,7 @@
     "functionName": "ButtonGroupSticker",
     "module": "catalog",
     "renderBasename": "ButtonGroupSticker_VARIANT_cell_type_toggle_set_length_2_focus_middle_40000116_6-88433e6a.png",
-    "sha256": "c3f5535a9578acee2df6554d8c576afe70e93ee068b1471fcfe5bfa016bc7500",
+    "sha256": "f905b205bd465375a63d3f24b861175853fa6280789ad56e0a7cbab466240861",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/ButtonGroups.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonGroupsKt.ButtonGroupSticker_VARIANT_cell-type-toggle-set-length-2-focus-start-40000116-6535": {
@@ -916,7 +916,7 @@
     "functionName": "GlimmerHorizontalPagerSamplePreview",
     "module": "samples-catalog",
     "renderBasename": "GlimmerHorizontalPagerSamplePreview-5eeb5626.png",
-    "sha256": "95f01e5ddae3901a78307c2a2429395b0c00aa62a86add6d106829d4ceb897af",
+    "sha256": "f43c5e82c45fab7748491f9d6c8d9d174498f23b083a8f91c84f6ecd9635212a",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/GlimmerPagerSamples.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.IconButtonSamplesKt.IconButtonPreview": {
@@ -974,6 +974,38 @@
     "renderBasename": "OnIndirectPointerGestureSampleUsagePreview-f25774ed.png",
     "sha256": "e1ec97f618a521a8fe6b1e020644311fd70d7d0c25eefb459e87b8f12c95ae63",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/IndirectPointerGestureSamples.kt"
+  },
+  "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "IndeterminateLinearProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "IndeterminateLinearProgressIndicatorPreview-50bec31f.png",
+    "sha256": "a01c5ebcf0d770ebaf7118e5e8b4cd805ee2e4cb26804ae7c65b2ca4873e0849",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt"
+  },
+  "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearWavyProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "IndeterminateLinearWavyProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "IndeterminateLinearWavyProgressIndicatorPreview-4f28044b.png",
+    "sha256": "34e55c003641feb788aa5a9d4efaed492ceb07c5703263bfd024909e31b78b18",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt"
+  },
+  "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "LinearProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "LinearProgressIndicatorPreview-bda2902a.png",
+    "sha256": "7a19983b3d0f0904c9b0d2a01f8e5dcb7fdec75742ce505915b1cfb60a43cf6d",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt"
+  },
+  "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "LinearWavyProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "LinearWavyProgressIndicatorPreview-2f316a92.png",
+    "sha256": "6888cb860aa3f9d7c54333916c51560e810b40709b926c15d85aacaf467b26bf",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.ListItemSamplesKt.ClickableListItemPreview": {
     "captureLabel": "",
@@ -1228,7 +1260,7 @@
     "functionName": "GlimmerPagerStateAnimateScrollToPageSamplePreview",
     "module": "samples-catalog",
     "renderBasename": "GlimmerPagerStateAnimateScrollToPageSamplePreview-4a421202.png",
-    "sha256": "87f750eb3d670df9da40fa8e7ede2dd9003dc4bd6931962c092bbf4384c8d3af",
+    "sha256": "d24e949a002f15abce85397ce8ceb99ab81fd9516935f1fbc408302c570bbdbd",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmersamples/GlimmerPagerSamplePreviews.kt"
   },
   "samples-catalog/ee.schimke.m3catalog.glimmersamples.GlimmerPagerSamplePreviewsKt.GlimmerPagerStateCustomAnimateScrollToPageSamplePreview": {
@@ -1236,7 +1268,7 @@
     "functionName": "GlimmerPagerStateCustomAnimateScrollToPageSamplePreview",
     "module": "samples-catalog",
     "renderBasename": "GlimmerPagerStateCustomAnimateScrollToPageSamplePreview-510f4944.png",
-    "sha256": "87f750eb3d670df9da40fa8e7ede2dd9003dc4bd6931962c092bbf4384c8d3af",
+    "sha256": "d24e949a002f15abce85397ce8ceb99ab81fd9516935f1fbc408302c570bbdbd",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmersamples/GlimmerPagerSamplePreviews.kt"
   },
   "samples-catalog/ee.schimke.m3catalog.glimmersamples.GlimmerPagerSamplePreviewsKt.GlimmerPagerStateScrollToPageSamplePreview": {
@@ -1244,7 +1276,7 @@
     "functionName": "GlimmerPagerStateScrollToPageSamplePreview",
     "module": "samples-catalog",
     "renderBasename": "GlimmerPagerStateScrollToPageSamplePreview-692dcd29.png",
-    "sha256": "87f750eb3d670df9da40fa8e7ede2dd9003dc4bd6931962c092bbf4384c8d3af",
+    "sha256": "d24e949a002f15abce85397ce8ceb99ab81fd9516935f1fbc408302c570bbdbd",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmersamples/GlimmerPagerSamplePreviews.kt"
   },
   "samples-catalog/ee.schimke.m3catalog.glimmersamples.StackSamplePreviewsKt.VerticalStackWithMultipleShapesSamplePreview": {
