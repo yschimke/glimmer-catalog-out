@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-03T09:07:56.770Z",
+  "generatedAt": "2026-12-04T12:37:14.805Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "4b9af51b8aa923f58107318266cb35f92e0815a0",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.2 (#98)",
+        "at": "2026-12-04T12:30:16Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "88c16cb31fc9829aac0d5f748e77f2ebef515deb",
         "subject": "fix(deps): update glimmer to 1.0.0-alpha23 and compileSdk to 37.2 (#97)",
