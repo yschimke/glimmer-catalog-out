@@ -1,10 +1,10 @@
 {
   "formatVersion": 1,
-  "sourceCommit": "88c16cb31fc9829aac0d5f748e77f2ebef515deb",
+  "sourceCommit": "4b9af51b8aa923f58107318266cb35f92e0815a0",
   "direction": "design-led",
   "status": "warn",
   "blocked": false,
-  "cacheKey": "d6173f563457934b1bb05c19073d9c87b8797ecb474829d14c750b2ff2b885d8",
+  "cacheKey": "4ba05fa89a8d2e28a8c5735ac66c6521c9e03f0c70efd8a9fe725f6db0c34fe6",
   "entries": [
     {
       "code": "catalog/src/main/kotlin/ee/schimke/m3catalog/glimmer/ButtonGroups.kt#ButtonGroupSticker",
