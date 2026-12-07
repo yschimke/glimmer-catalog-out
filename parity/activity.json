@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-04T12:37:14.805Z",
+  "generatedAt": "2026-12-07T06:36:03.943Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
@@ -234,22 +234,6 @@
         "sha": "be29590638c036947f91e2fc453b45c4a1335f3b",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.3 (#70)",
         "at": "2026-11-08T01:07:43Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a4095a1b8304639a1bd82f41b81d16a048c0a66a",
-        "subject": "chore(deps): update gradle to v9.9.0 (#69)",
-        "at": "2026-11-07T04:02:02Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a0f7cc5c4d82710310ba25ed12f68bc0390d9a23",
-        "subject": "chore(deps): update github-actions (#68)",
-        "at": "2026-11-07T03:58:34Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
