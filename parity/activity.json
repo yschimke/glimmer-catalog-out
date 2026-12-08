@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-07T06:36:03.943Z",
+  "generatedAt": "2026-12-08T17:12:31.965Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "52de668b751fb22596092e5248e4c9a43156004b",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.4 (#99)",
+        "at": "2026-12-08T17:05:41Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "4b9af51b8aa923f58107318266cb35f92e0815a0",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.2 (#98)",
@@ -226,14 +234,6 @@
         "sha": "045bf36936a8f3ce3e3bd1af2d612e6a0dbbb7ce",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.4 (#71)",
         "at": "2026-11-10T01:14:21Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "be29590638c036947f91e2fc453b45c4a1335f3b",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.3 (#70)",
-        "at": "2026-11-08T01:07:43Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
