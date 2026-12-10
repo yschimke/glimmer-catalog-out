@@ -6,7 +6,7 @@
 </g>
 <g filter="url(#filter0_f_40000113_4195)">
 <rect width="48" height="48" rx="20" fill="white" fill-opacity="0.16"/>
-<rect x="3" y="3" width="42" height="42" rx="17" stroke="url(#paint0_linear_40000113_4195)" stroke-width="6"/>
+<rect x="3" y="3" width="42" height="42" rx="17" stroke-width="6" stroke="url(#paint0_linear_40000113_4195)"/>
 </g>
 </g>
 <defs>
