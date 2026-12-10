@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":samples-catalog"
   },
-  "generatedAt": "2026-12-08T17:12:17.752Z",
+  "generatedAt": "2026-12-10T22:09:33.293Z",
   "mappings": [
     {
       "componentId": "AlertDialog/AlertDialogSample",

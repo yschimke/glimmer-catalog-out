@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-08T17:12:31.965Z",
+  "generatedAt": "2026-12-10T22:09:51.282Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "6d771c2f894f9c11d623a6363ccd17740e579af1",
+        "subject": "chore(deps): update gradle to v9.9.4 (#100)",
+        "at": "2026-12-10T22:00:15Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "52de668b751fb22596092e5248e4c9a43156004b",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.4 (#99)",
@@ -226,14 +234,6 @@
         "sha": "d3d59e9ad5ed82b5830bd84b7a422d1c6bafb295",
         "subject": "chore(deps): update gradle to v9.9.1 (#72)",
         "at": "2026-11-10T23:05:50Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "045bf36936a8f3ce3e3bd1af2d612e6a0dbbb7ce",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.27.4 (#71)",
-        "at": "2026-11-10T01:14:21Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
