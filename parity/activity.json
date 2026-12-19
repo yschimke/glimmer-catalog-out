@@ -1,11 +1,27 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-14T06:40:06.033Z",
+  "generatedAt": "2026-12-19T00:55:54.361Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "d8d6fbe2203c02b3f3c72eb4afc2c5166b9a7e89",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.6 (#103)",
+        "at": "2026-12-19T00:47:48Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
+      {
+        "sha": "c9e8f04e48f62ac3a390ae649e62fa256ead28a4",
+        "subject": "chore(deps): update gradle/actions action to v6.5.0 (#102)",
+        "at": "2026-12-16T18:52:04Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "6d771c2f894f9c11d623a6363ccd17740e579af1",
         "subject": "chore(deps): update gradle to v9.9.4 (#100)",
@@ -186,22 +202,6 @@
         "sha": "dc6bbb40f8b5ada3026831d32f98b11f2e305397",
         "subject": "chore(deps): update gradle to v9.9.2 (#79)",
         "at": "2026-11-19T22:49:25Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "0c7872c40a30dc41d9f4bcb19215653bb83e144f",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.28.0 (#77)",
-        "at": "2026-11-15T17:49:15Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b4ad11883275c340a4c0da60326717840fae65c2",
-        "subject": "chore(deps): update actions/setup-java action to v6.3.0 (#76)",
-        "at": "2026-11-14T08:22:55Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
