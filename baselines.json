@@ -164,7 +164,7 @@
     "functionName": "ToggleButtonCheckedSticker",
     "module": "catalog",
     "renderBasename": "ToggleButtonCheckedSticker-2c7b111d.png",
-    "sha256": "42bd0ecdfead23b68a599197fbd00889c787d0da4340d496499cf2994af23e6b",
+    "sha256": "276d1423a0212e865d046ef2e5960a21efabecfcf723e85379b119c6a7986ede",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/Buttons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonLargeSticker": {
@@ -212,7 +212,7 @@
     "functionName": "ToggleButtonSticker",
     "module": "catalog",
     "renderBasename": "ToggleButtonSticker_VARIANT_cell_state_enabled_size_large_toggle_true_40000113_4-630c5151.png",
-    "sha256": "0f77167c695e237f738dd85e994667a50604701c0ebb2151dc1c0809780db21f",
+    "sha256": "b0551db39ad9a9bf1161cc203031427d36f13ad6322746dc582f716eb7b70520",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/Buttons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-focused-size-default-toggle-true-40000113-4092": {
@@ -220,7 +220,7 @@
     "functionName": "ToggleButtonSticker",
     "module": "catalog",
     "renderBasename": "ToggleButtonSticker_VARIANT_cell_state_focused_size_default_toggle_true_40000113-0f025f59.png",
-    "sha256": "c6bbd7b3b96dc53529a05f545c7836cfa6512f817fe9a52845d21e684a08356b",
+    "sha256": "c92ddc22605b50c899ded7c5c71cce21ab6f027d05ef4bb427faaf3f8cf63eee",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/Buttons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-focused-size-large-toggle-true-40000113-4112": {
@@ -228,7 +228,7 @@
     "functionName": "ToggleButtonSticker",
     "module": "catalog",
     "renderBasename": "ToggleButtonSticker_VARIANT_cell_state_focused_size_large_toggle_true_40000113_4-76923d65.png",
-    "sha256": "32e6bae454fde59ad9da88df2881198a8717bb655b2e324f9ce626d0693edffb",
+    "sha256": "08e24e9e36e9937ef85ca987e30f7d5a0689f71611ce028210808b70548f02a2",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/Buttons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-pressed-size-default-toggle-true-40000113-4102": {
@@ -236,7 +236,7 @@
     "functionName": "ToggleButtonSticker",
     "module": "catalog",
     "renderBasename": "ToggleButtonSticker_VARIANT_cell_state_pressed_size_default_toggle_true_40000113-113fe0dc.png",
-    "sha256": "0771fb7f92d9415f9c514724f7de07ee0c0a995a524f1d1f9deca725514299e7",
+    "sha256": "3d99daabdddc7825fef121b829e864387bf3aefb7f6d7983d4667d135faf764a",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/Buttons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-pressed-size-large-toggle-true-40000113-4122": {
@@ -244,7 +244,7 @@
     "functionName": "ToggleButtonSticker",
     "module": "catalog",
     "renderBasename": "ToggleButtonSticker_VARIANT_cell_state_pressed_size_large_toggle_true_40000113_4-89e93abb.png",
-    "sha256": "3a6f03d0af84b97fc976130179b41cb17aa8a6118c6e4e3e768714beb69836a6",
+    "sha256": "926a933f3f44e88c50a42d646974982a079c1bfd9b2d28d9735be04dcf09c85f",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/Buttons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_disabled": {
@@ -428,7 +428,7 @@
     "functionName": "IconToggleButtonCheckedSticker",
     "module": "catalog",
     "renderBasename": "IconToggleButtonCheckedSticker-f8b4c53f.png",
-    "sha256": "1ca51b062bc6697d9722b178996db6b3b6b567cb2ce56d990d99b55664bb3eb7",
+    "sha256": "e6677d2a785c977bb5018c51ca0602daf6239b004e05b0898def167ba310fcf9",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/IconButtons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.IconButtonsKt.IconToggleButtonSticker": {
@@ -444,7 +444,7 @@
     "functionName": "IconToggleButtonSticker",
     "module": "catalog",
     "renderBasename": "IconToggleButtonSticker_VARIANT_cell_toggle_true_state_focused_40000113_4188-98ae2f8c.png",
-    "sha256": "1ee980b7136df7415820b89a284b6bb79a7be44b64235f944f3622a35517a254",
+    "sha256": "8bd9f059730861bb40650878931999077814d7ac273b4e6c43b7ed62dde095f5",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/IconButtons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.IconButtonsKt.IconToggleButtonSticker_VARIANT_cell-toggle-true-state-pressed-40000113-4195": {
@@ -452,7 +452,7 @@
     "functionName": "IconToggleButtonSticker",
     "module": "catalog",
     "renderBasename": "IconToggleButtonSticker_VARIANT_cell_toggle_true_state_pressed_40000113_4195-d6b6c8d3.png",
-    "sha256": "150622fa3df5156f889148cd2a4a13104f5328cdb0f92bc4c1be6336dc8e2717",
+    "sha256": "cbea0833b30ce2752f359382a34d8fbb384ada662a200cfd08942a406dbcbb0a",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/IconButtons.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.IconButtonsKt.IconToggleButtonSticker_VARIANT_disabled": {
@@ -668,7 +668,7 @@
     "functionName": "ContainedVoiceInputIndicatorSticker",
     "module": "catalog",
     "renderBasename": "ContainedVoiceInputIndicatorSticker-c6a24955.png",
-    "sha256": "4acbf1c5464407ff72166938df064f31f866d81e4b2807734fbcd7c0889fc097",
+    "sha256": "11050f3ab81263054e7f952ee024b13b139656ab100fd60a23fd54482b49d0b2",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/VoiceInput.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.VoiceInputKt.QuietVoiceInputIndicatorSticker": {
@@ -676,7 +676,7 @@
     "functionName": "QuietVoiceInputIndicatorSticker",
     "module": "catalog",
     "renderBasename": "QuietVoiceInputIndicatorSticker-d58200b1.png",
-    "sha256": "f529e71dd1942c1e7e4356d40f4a24937ac3c567fb560e6546e05ad71dea1d6a",
+    "sha256": "7aaefda36f66db1a99dc610b1af70ce0edb176f104c32c9a48188ae39a1b919c",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/VoiceInput.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.VoiceInputKt.VoiceInputIndicatorSticker": {
@@ -684,7 +684,7 @@
     "functionName": "VoiceInputIndicatorSticker",
     "module": "catalog",
     "renderBasename": "VoiceInputIndicatorSticker-00b6c266.png",
-    "sha256": "f529e71dd1942c1e7e4356d40f4a24937ac3c567fb560e6546e05ad71dea1d6a",
+    "sha256": "7aaefda36f66db1a99dc610b1af70ce0edb176f104c32c9a48188ae39a1b919c",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/VoiceInput.kt"
   },
   "catalog/ee.schimke.m3catalog.glimmer.VoiceInputKt.VoiceInputIndicatorSticker_VARIANT_cell-volume-quiet-contained-yes-40000116-9342": {
@@ -692,7 +692,7 @@
     "functionName": "VoiceInputIndicatorSticker",
     "module": "catalog",
     "renderBasename": "VoiceInputIndicatorSticker_VARIANT_cell_volume_quiet_contained_yes_40000116_9342-e4a2fc08.png",
-    "sha256": "4acbf1c5464407ff72166938df064f31f866d81e4b2807734fbcd7c0889fc097",
+    "sha256": "11050f3ab81263054e7f952ee024b13b139656ab100fd60a23fd54482b49d0b2",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmer/VoiceInput.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.ButtonGroupSamplesKt.ButtonGroupPreview": {
@@ -879,12 +879,44 @@
     "sha256": "de768c7880a4bddb5220d47b6d9d86af1e1a44f977970e27200cbfe90e933e87",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CardSamples.kt"
   },
+  "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "CircularProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "CircularProgressIndicatorPreview-8b98bdb4.png",
+    "sha256": "599180f403f5b4bfa40ea58a2d4a0f7a75d2f1abfc25c650f5353e6a44eaa6a2",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt"
+  },
+  "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularWavyProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "CircularWavyProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "CircularWavyProgressIndicatorPreview-f348cabe.png",
+    "sha256": "30a607af933e1badacd8e52929a4c488c13ca48f36d56d3a1e316f7306050ec6",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt"
+  },
+  "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "IndeterminateCircularProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "IndeterminateCircularProgressIndicatorPreview-7253d7ab.png",
+    "sha256": "9e224cbc75b0482d937d3944f431295518ef52ac60150646369a3502eccd9273",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt"
+  },
+  "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularWavyProgressIndicatorPreview": {
+    "captureLabel": "",
+    "functionName": "IndeterminateCircularWavyProgressIndicatorPreview",
+    "module": "samples-catalog",
+    "renderBasename": "IndeterminateCircularWavyProgressIndicatorPreview-2f3aefcc.png",
+    "sha256": "5ed86d93d568cf5b9a55b6964e5a6c5b1dae31894f6a0ae95193166a807ea3e9",
+    "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt"
+  },
   "samples-catalog/androidx.xr.glimmer.samples.ColorsSamplesKt.ColorsPreview": {
     "captureLabel": "",
     "functionName": "ColorsPreview",
     "module": "samples-catalog",
     "renderBasename": "ColorsPreview-f3346277.png",
-    "sha256": "f854a9c8159f66b4558b3f636cb6e7556a5649171e385fd750ce169588551425",
+    "sha256": "52ecf37e6905d588a94556de3f2318ec306a71346ec1670f6ef5063392e9c620",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/ColorsSamples.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.DepthEffectLevelsSampleKt.DepthEffectPreview": {
@@ -948,7 +980,7 @@
     "functionName": "IconPreview",
     "module": "samples-catalog",
     "renderBasename": "IconPreview-3f3cd948.png",
-    "sha256": "4a59e1b11d2dacdaee79f58e200dc13c04ac4b0fc912e9d550ec6f35280da9ed",
+    "sha256": "9d4898ca563e29880be754c7e85dcd69ab39ccdba9a019c605bd55f062358e1d",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/IconSamples.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.IconToggleButtonSamplesKt.CustomColorsIconToggleButtonPreview": {
@@ -980,7 +1012,7 @@
     "functionName": "IndeterminateLinearProgressIndicatorPreview",
     "module": "samples-catalog",
     "renderBasename": "IndeterminateLinearProgressIndicatorPreview-50bec31f.png",
-    "sha256": "a01c5ebcf0d770ebaf7118e5e8b4cd805ee2e4cb26804ae7c65b2ca4873e0849",
+    "sha256": "c39ac4b96ea60f195f367c5c16e30a5738db50176842058457c4109c3965900e",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.IndeterminateLinearWavyProgressIndicatorPreview": {
@@ -996,7 +1028,7 @@
     "functionName": "LinearProgressIndicatorPreview",
     "module": "samples-catalog",
     "renderBasename": "LinearProgressIndicatorPreview-bda2902a.png",
-    "sha256": "7a19983b3d0f0904c9b0d2a01f8e5dcb7fdec75742ce505915b1cfb60a43cf6d",
+    "sha256": "d821bfd5031788c810c26dc44eb1df48e38b38b4433a61dabd610d262644814b",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorPreview": {
@@ -1004,7 +1036,7 @@
     "functionName": "LinearWavyProgressIndicatorPreview",
     "module": "samples-catalog",
     "renderBasename": "LinearWavyProgressIndicatorPreview-2f316a92.png",
-    "sha256": "6888cb860aa3f9d7c54333916c51560e810b40709b926c15d85aacaf467b26bf",
+    "sha256": "a5345cbbd8104aa9f4fcb9f84e308551d083d90cf0043f42ec59553e231208c2",
     "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/LinearProgressIndicatorSamples.kt"
   },
   "samples-catalog/androidx.xr.glimmer.samples.ListItemSamplesKt.ClickableListItemPreview": {
@@ -1300,7 +1332,7 @@
     "functionName": "VoiceInputIndicatorSampleUsagePreview",
     "module": "samples-catalog",
     "renderBasename": "VoiceInputIndicatorSampleUsagePreview-1ff482ac.png",
-    "sha256": "f529e71dd1942c1e7e4356d40f4a24937ac3c567fb560e6546e05ad71dea1d6a",
+    "sha256": "7aaefda36f66db1a99dc610b1af70ce0edb176f104c32c9a48188ae39a1b919c",
     "sourceFile": "src/main/kotlin/ee/schimke/m3catalog/glimmersamples/VoiceInputIndicatorSamplePreviews.kt"
   }
 }
