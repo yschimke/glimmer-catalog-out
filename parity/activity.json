@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-20T05:01:33.665Z",
+  "generatedAt": "2026-12-20T08:59:54.560Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "12a800be7a7857eca47c3942f52edf3b534621ee",
+        "subject": "feat: update Glimmer, vendored CMP port, and samples to 1.0.0-alpha24 (#105)",
+        "at": "2026-12-20T08:44:42Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "acbf22cf49f5a7844ab7f82e4f12cd5297b22cdf",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.8 (#104)",
@@ -170,22 +178,6 @@
         "sha": "4bcf600fdd3bdb4653ea22fef0bbaef4d5cfe123",
         "subject": "chore(deps): update dependency java-jdk to v21.0.13+100000002.0.lts (#81)",
         "at": "2026-11-20T12:57:24Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "af88cec41c6ab1dd4df7e30dd425665476d5e1bd",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.28.1 (#80)",
-        "at": "2026-11-20T07:16:38Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "b9661e1fcce155dd66b7163d7b7354002f85d7f0",
-        "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.28.0 (#67)",
-        "at": "2026-11-20T07:14:14Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []

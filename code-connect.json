@@ -7,7 +7,7 @@
     "ref": "main",
     "module": ":samples-catalog"
   },
-  "generatedAt": "2026-12-20T05:01:14.724Z",
+  "generatedAt": "2026-12-20T08:59:39.263Z",
   "mappings": [
     {
       "componentId": "AlertDialog/AlertDialogSample",
@@ -422,6 +422,62 @@
         "import androidx.xr.glimmer.samples.ClickableImageCardWithTitleAndSubtitleAndLeadingIconSample"
       ],
       "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/card-clickableimagecardwithtitleandsubtitleandleadingiconsample__ideal__default.svg"
+    },
+    {
+      "componentId": "CircularProgressIndicator/CircularProgressIndicatorSample",
+      "figmaLayerName": "CircularProgressIndicator/CircularProgressIndicatorSample",
+      "componentName": "CircularProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "CircularProgressIndicatorPreview",
+      "codeSnippet": "CircularProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.CircularProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-circularprogressindicatorsample__ideal__default.svg"
+    },
+    {
+      "componentId": "CircularProgressIndicator/IndeterminateCircularProgressIndicatorSample",
+      "figmaLayerName": "CircularProgressIndicator/IndeterminateCircularProgressIndicatorSample",
+      "componentName": "IndeterminateCircularProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "IndeterminateCircularProgressIndicatorPreview",
+      "codeSnippet": "IndeterminateCircularProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.IndeterminateCircularProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-indeterminatecircularprogressindicatorsample__ideal__default.svg"
+    },
+    {
+      "componentId": "CircularProgressIndicator/CircularWavyProgressIndicatorSample",
+      "figmaLayerName": "CircularProgressIndicator/CircularWavyProgressIndicatorSample",
+      "componentName": "CircularWavyProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "CircularWavyProgressIndicatorPreview",
+      "codeSnippet": "CircularWavyProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.CircularWavyProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-circularwavyprogressindicatorsample__ideal__default.svg"
+    },
+    {
+      "componentId": "CircularProgressIndicator/IndeterminateCircularWavyProgressIndicatorSample",
+      "figmaLayerName": "CircularProgressIndicator/IndeterminateCircularWavyProgressIndicatorSample",
+      "componentName": "IndeterminateCircularWavyProgressIndicatorSample",
+      "source": "https://github.com/yschimke/glimmer-catalog/blob/main/samples-catalog/src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "label": "Compose",
+      "confidence": "HIGH",
+      "previewName": "IndeterminateCircularWavyProgressIndicatorPreview",
+      "codeSnippet": "IndeterminateCircularWavyProgressIndicatorSample()",
+      "imports": [
+        "import androidx.xr.glimmer.samples.IndeterminateCircularWavyProgressIndicatorSample"
+      ],
+      "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-indeterminatecircularwavyprogressindicatorsample__ideal__default.svg"
     },
     {
       "componentId": "Colors/ColorsSample",

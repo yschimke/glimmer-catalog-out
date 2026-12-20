@@ -23,7 +23,7 @@
     <rect x="456" y="132" width="48" height="48" fill="none" fill-opacity="0" stroke="#3B72A8" stroke-width="1" stroke-opacity="0.5"/>
   </g>
   <g>
-    <path d="M480,212 H480 A20,20 0 0 1 500,232 V232 A20,20 0 0 1 480,252 H480 A20,20 0 0 1 460,232 V232 A20,20 0 0 1 480,212 Z" fill="#9BBFFF" fill-opacity="1" stroke="#B0813B" stroke-width="1.5" stroke-opacity="1"/>
-    <text x="463" y="224" font-family="system-ui, sans-serif" font-size="9" fill="#B0813B">#FF9BBFFF  pad 12.0dp</text>
+    <path d="M480,212 H480 A20,20 0 0 1 500,232 V232 A20,20 0 0 1 480,252 H480 A20,20 0 0 1 460,232 V232 A20,20 0 0 1 480,212 Z" fill="#79ACFE" fill-opacity="1" stroke="#B0813B" stroke-width="1.5" stroke-opacity="1"/>
+    <text x="463" y="224" font-family="system-ui, sans-serif" font-size="9" fill="#B0813B">#FF79ACFE  pad 12.0dp</text>
   </g>
 </svg>

@@ -3724,6 +3724,267 @@
             ]
         },
         {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.CircularProgressIndicatorKt.CircularProgressIndicator",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.CircularProgressIndicatorKt",
+                "callable": "androidx.xr.glimmer.CircularProgressIndicator",
+                "name": "CircularProgressIndicator",
+                "origin": "LIBRARY",
+                "jvmName": null,
+                "descriptor": null,
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [
+                {
+                    "name": "progress",
+                    "type": "() -> Float",
+                    "typeFqn": "kotlin.Function0",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": "kotlin.Float"
+                },
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "color",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "trackColor",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "strokeWidth",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "gapSize",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "overloads collided under this canonical id, so no single call site identifies one",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": true,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.CircularWavyProgressIndicatorKt.CircularWavyProgressIndicator",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.CircularWavyProgressIndicatorKt",
+                "callable": "androidx.xr.glimmer.CircularWavyProgressIndicator",
+                "name": "CircularWavyProgressIndicator",
+                "origin": "LIBRARY",
+                "jvmName": null,
+                "descriptor": null,
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [
+                {
+                    "name": "progress",
+                    "type": "() -> Float",
+                    "typeFqn": "kotlin.Function0",
+                    "hasDefault": false,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": "kotlin.Float"
+                },
+                {
+                    "name": "modifier",
+                    "type": "Modifier",
+                    "typeFqn": "androidx.compose.ui.Modifier",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "color",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "trackColor",
+                    "type": "Color",
+                    "typeFqn": "androidx.compose.ui.graphics.Color",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "strokeWidth",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "gapSize",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                },
+                {
+                    "name": "wavelength",
+                    "type": "Dp",
+                    "typeFqn": "androidx.compose.ui.unit.Dp",
+                    "hasDefault": true,
+                    "composableSlot": false,
+                    "composableSlotReceiver": null,
+                    "nullable": false,
+                    "noArgConstructible": false,
+                    "noArgFactory": null,
+                    "scopeDslReceiver": null,
+                    "lambdaReturnTypeFqn": null
+                }
+            ],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                },
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": null,
+                "imports": [],
+                "refusedReason": "overloads collided under this canonical id, so no single call site identifies one",
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": true,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": []
+        },
+        {
             "canonicalId": "samples-catalog/androidx.xr.glimmer.IconButtonKt.IconButton",
             "componentIds": [],
             "symbol": {
@@ -9604,6 +9865,194 @@
                 "call": "TrailingImageCardSample()",
                 "imports": [
                     "androidx.xr.glimmer.samples.TrailingImageCardSample"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.CircularProgressIndicatorSample",
+                "name": "CircularProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "CircularProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "CircularProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.CircularProgressIndicatorSample"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularWavyProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.CircularWavyProgressIndicatorSample",
+                "name": "CircularWavyProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "CircularWavyProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "CircularWavyProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.CircularWavyProgressIndicatorSample"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.IndeterminateCircularProgressIndicatorSample",
+                "name": "IndeterminateCircularProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "IndeterminateCircularProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "IndeterminateCircularProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.IndeterminateCircularProgressIndicatorSample"
+                ],
+                "refusedReason": null,
+                "requiredOptIns": [],
+                "androidxOptIns": []
+            },
+            "signatureKnown": true,
+            "callableFromAnotherFile": true,
+            "hasTypeParameters": false,
+            "hasContextReceivers": false,
+            "overloadsCollided": false,
+            "builder": null,
+            "requiredOptIns": [],
+            "androidxOptIns": [],
+            "overloads": [
+                {
+                    "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                    "parameters": []
+                }
+            ]
+        },
+        {
+            "canonicalId": "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularWavyProgressIndicatorSample",
+            "componentIds": [],
+            "symbol": {
+                "jvmOwner": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt",
+                "callable": "androidx.xr.glimmer.samples.IndeterminateCircularWavyProgressIndicatorSample",
+                "name": "IndeterminateCircularWavyProgressIndicatorSample",
+                "origin": "LIBRARY",
+                "jvmName": "IndeterminateCircularWavyProgressIndicatorSample",
+                "descriptor": "(Landroidx/compose/runtime/Composer;I)V",
+                "sourceFile": null,
+                "docs": "unavailable",
+                "receiver": null
+            },
+            "parameters": [],
+            "slots": [],
+            "bindings": [
+                {
+                    "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularWavyProgressIndicatorPreview",
+                    "componentId": null,
+                    "group": null
+                }
+            ],
+            "code": {
+                "call": "IndeterminateCircularWavyProgressIndicatorSample()",
+                "imports": [
+                    "androidx.xr.glimmer.samples.IndeterminateCircularWavyProgressIndicatorSample"
                 ],
                 "refusedReason": null,
                 "requiredOptIns": [],

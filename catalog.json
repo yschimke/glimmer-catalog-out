@@ -2319,6 +2319,110 @@
       ]
     },
     {
+      "componentId": "CircularProgressIndicator/CircularProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/circularprogressindicator-circularprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 60,
+          "height": 60,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/circularprogressindicator-circularprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-circularprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "group": "CircularProgressIndicator",
+      "caption": "`CircularProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/circularprogressindicator-circularprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 62,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "CircularProgressIndicatorPreview"
+    },
+    {
+      "componentId": "CircularProgressIndicator/IndeterminateCircularProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/circularprogressindicator-indeterminatecircularprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 60,
+          "height": 60,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/circularprogressindicator-indeterminatecircularprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-indeterminatecircularprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "group": "CircularProgressIndicator",
+      "caption": "`IndeterminateCircularProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/circularprogressindicator-indeterminatecircularprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 68,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "IndeterminateCircularProgressIndicatorPreview"
+    },
+    {
+      "componentId": "CircularProgressIndicator/CircularWavyProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/circularprogressindicator-circularwavyprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 60,
+          "height": 60,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/circularprogressindicator-circularwavyprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularWavyProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-circularwavyprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "group": "CircularProgressIndicator",
+      "caption": "`CircularWavyProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/circularprogressindicator-circularwavyprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 74,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "CircularWavyProgressIndicatorPreview"
+    },
+    {
+      "componentId": "CircularProgressIndicator/IndeterminateCircularWavyProgressIndicatorSample",
+      "images": [
+        {
+          "variant": "ideal",
+          "path": "images/circularprogressindicator-indeterminatecircularwavyprogressindicatorsample/ideal__default.png",
+          "state": "default",
+          "width": 60,
+          "height": 60,
+          "livePreview": "https://preview.coo.ee/glimmer-samples/p/circularprogressindicator-indeterminatecircularwavyprogressindicatorsample__ideal__default",
+          "previewId": "androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularWavyProgressIndicatorPreview",
+          "density": 1,
+          "figmaSvg": "https://preview.coo.ee/glimmer-samples/render/circularprogressindicator-indeterminatecircularwavyprogressindicatorsample__ideal__default.svg"
+        }
+      ],
+      "greenlines": [],
+      "redlines": [],
+      "group": "CircularProgressIndicator",
+      "caption": "`IndeterminateCircularWavyProgressIndicatorSample` — the sample upstream's own `@Preview` renders.",
+      "wireframe": "wireframes/circularprogressindicator-indeterminatecircularwavyprogressindicatorsample.svg",
+      "sourceFile": "src/main/kotlin/upstream/androidx/xr/glimmer/samples/CircularProgressIndicatorSamples.kt",
+      "sourceModule": ":samples-catalog",
+      "bodyLine": 80,
+      "sourceDirectory": "samples-catalog",
+      "sourceFunction": "IndeterminateCircularWavyProgressIndicatorPreview"
+    },
+    {
       "componentId": "Colors/ColorsSample",
       "images": [
         {
@@ -2352,12 +2456,12 @@
         },
         {
           "bounds": {
-            "x": 868,
+            "x": 867,
             "y": 36,
-            "width": 76,
+            "width": 77,
             "height": 26
           },
-          "label": "9BBFFF",
+          "label": "79ACFE",
           "padding": {
             "start": 16,
             "top": 16,
@@ -2412,12 +2516,12 @@
         },
         {
           "bounds": {
-            "x": 867,
+            "x": 874,
             "y": 192,
-            "width": 77,
+            "width": 70,
             "height": 26
           },
-          "label": "FFA7A0",
+          "label": "FF8981",
           "padding": {
             "start": 16,
             "top": 16,
@@ -2442,12 +2546,12 @@
         },
         {
           "bounds": {
-            "x": 867,
+            "x": 870,
             "y": 270,
-            "width": 77,
+            "width": 74,
             "height": 26
           },
-          "label": "63FEA8",
+          "label": "58FFA5",
           "padding": {
             "start": 16,
             "top": 16,
@@ -5363,7 +5467,7 @@
     "androidx.xr.glimmer:glimmer"
   ],
   "renderer": "compose-preview 2.68.6",
-  "generatedAt": "2026-12-20T05:01:08.504Z",
+  "generatedAt": "2026-12-20T08:59:33.035Z",
   "display": {
     "surface": "dark",
     "role": "samples"
