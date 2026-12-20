@@ -1,6 +1,6 @@
 {
     "formatVersion": "compose-preview-history/v1",
-    "generatedFrom": "68c4864b29c8fd03e53642a42b6625e80f009624",
+    "generatedFrom": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
     "previews": {
         "catalog/ee.schimke.m3catalog.glimmer.ButtonGroupsKt.ButtonGroupSticker": {
             "path": "renders/catalog/ButtonGroupSticker-bf99a803.png",
@@ -320,6 +320,13 @@
             "path": "renders/catalog/ToggleButtonCheckedSticker-2c7b111d.png",
             "versions": [
                 {
+                    "blob": "ccd4fbc86ab4db59558c73789491bdf50fe7cdd1",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "86bc05605f4fa9f98355070cde8c818f6d3c7665",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
                     "date": "2026-11-21T13:09:36Z",
@@ -327,7 +334,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -410,6 +417,13 @@
             "path": "renders/catalog/ToggleButtonSticker_VARIANT_cell_state_enabled_size_large_toggle_true_40000113_4-630c5151.png",
             "versions": [
                 {
+                    "blob": "c61b946c860faee42e39b1c1e4314f1f508bcd45",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "7152e85e09b27c82b280a7c1ac7bd951cc999283",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
                     "date": "2026-11-21T13:09:36Z",
@@ -417,13 +431,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-focused-size-default-toggle-true-40000113-4092": {
             "path": "renders/catalog/ToggleButtonSticker_VARIANT_cell_state_focused_size_default_toggle_true_40000113-0f025f59.png",
             "versions": [
+                {
+                    "blob": "0fcf2160e981b4c623fa2270451ec95cb4668fe7",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "93aa60258a980196aa7722c94fb3b0fde34fefd8",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
@@ -432,13 +453,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-focused-size-large-toggle-true-40000113-4112": {
             "path": "renders/catalog/ToggleButtonSticker_VARIANT_cell_state_focused_size_large_toggle_true_40000113_4-76923d65.png",
             "versions": [
+                {
+                    "blob": "49a5bbb3efd76f6e935ba4ff39b21b3e6204c7bc",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "198d0df9efab42af70da359a6cffa7a8a8198263",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
@@ -447,13 +475,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-pressed-size-default-toggle-true-40000113-4102": {
             "path": "renders/catalog/ToggleButtonSticker_VARIANT_cell_state_pressed_size_default_toggle_true_40000113-113fe0dc.png",
             "versions": [
+                {
+                    "blob": "dec609e73c27c2a615ed26ec2a00a2932209bb58",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "d3697bf15570d38c5ebea6dd6156a4e0da4d3cc6",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
@@ -462,13 +497,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.m3catalog.glimmer.ButtonsKt.ToggleButtonSticker_VARIANT_cell-state-pressed-size-large-toggle-true-40000113-4122": {
             "path": "renders/catalog/ToggleButtonSticker_VARIANT_cell_state_pressed_size_large_toggle_true_40000113_4-89e93abb.png",
             "versions": [
+                {
+                    "blob": "cb7a30dc335492d25832a699905bc117f297783d",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "6ec5cf17c168ffe06ef2fa66f529a871fb234cee",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
@@ -477,7 +519,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -815,6 +857,13 @@
             "path": "renders/catalog/IconToggleButtonCheckedSticker-f8b4c53f.png",
             "versions": [
                 {
+                    "blob": "dba447e9ff11d12533420d17821cacb9f41be1b5",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "7bb00f61ac15d43e621791fd48682f8211ef230c",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
                     "date": "2026-11-21T13:09:36Z",
@@ -822,7 +871,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -845,6 +894,13 @@
             "path": "renders/catalog/IconToggleButtonSticker_VARIANT_cell_toggle_true_state_focused_40000113_4188-98ae2f8c.png",
             "versions": [
                 {
+                    "blob": "1e32466b741dcd190ca2f4cbc9964784b8a4a76a",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "f62218f33541d07e72c76b386da13a98edeb55a2",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
                     "date": "2026-11-21T13:09:36Z",
@@ -852,13 +908,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.m3catalog.glimmer.IconButtonsKt.IconToggleButtonSticker_VARIANT_cell-toggle-true-state-pressed-40000113-4195": {
             "path": "renders/catalog/IconToggleButtonSticker_VARIANT_cell_toggle_true_state_pressed_40000113_4195-d6b6c8d3.png",
             "versions": [
+                {
+                    "blob": "3cf8b873f993c062aa477cab64dc1f7535ed64a5",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "5633f3b3edd36cd43b3cc0b3edf4c68a8df88e5e",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
@@ -867,7 +930,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -1265,6 +1328,13 @@
             "path": "renders/catalog/ContainedVoiceInputIndicatorSticker-c6a24955.png",
             "versions": [
                 {
+                    "blob": "18f5591f3f62cf04a466267fa489b415d168e8cd",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "2995aa4847cae93a350f97c60cdd4eb67920b221",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
                     "date": "2026-11-21T13:09:36Z",
@@ -1272,7 +1342,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -1280,20 +1350,12 @@
             "path": "renders/catalog/QuietVoiceInputIndicatorSticker-d58200b1.png",
             "versions": [
                 {
-                    "blob": "2c785cd0f72e5c4087c659ece7472ae5b8444bc7",
-                    "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
-                    "date": "2026-11-21T13:09:36Z",
-                    "sourceSha": "3e00f5b0",
+                    "blob": "5e80e5fd8072afd6a47f754c09b086a0cb3dbebd",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
                     "commits": 1
-                }
-            ],
-            "observations": 1,
-            "unstable": false,
-            "flapCount": 0
-        },
-        "catalog/ee.schimke.m3catalog.glimmer.VoiceInputKt.VoiceInputIndicatorSticker": {
-            "path": "renders/catalog/VoiceInputIndicatorSticker-00b6c266.png",
-            "versions": [
+                },
                 {
                     "blob": "2c785cd0f72e5c4087c659ece7472ae5b8444bc7",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
@@ -1302,13 +1364,42 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "catalog/ee.schimke.m3catalog.glimmer.VoiceInputKt.VoiceInputIndicatorSticker": {
+            "path": "renders/catalog/VoiceInputIndicatorSticker-00b6c266.png",
+            "versions": [
+                {
+                    "blob": "5e80e5fd8072afd6a47f754c09b086a0cb3dbebd",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
+                    "blob": "2c785cd0f72e5c4087c659ece7472ae5b8444bc7",
+                    "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
+                    "date": "2026-11-21T13:09:36Z",
+                    "sourceSha": "3e00f5b0",
+                    "commits": 1
+                }
+            ],
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "catalog/ee.schimke.m3catalog.glimmer.VoiceInputKt.VoiceInputIndicatorSticker_VARIANT_cell-volume-quiet-contained-yes-40000116-9342": {
             "path": "renders/catalog/VoiceInputIndicatorSticker_VARIANT_cell_volume_quiet_contained_yes_40000116_9342-e4a2fc08.png",
             "versions": [
+                {
+                    "blob": "18f5591f3f62cf04a466267fa489b415d168e8cd",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "2995aa4847cae93a350f97c60cdd4eb67920b221",
                     "commit": "862dcc181d9a9f35fcefd01f7f5d8ce0dca353b8",
@@ -1317,7 +1408,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -1820,9 +1911,76 @@
             "unstable": false,
             "flapCount": 0
         },
+        "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/CircularProgressIndicatorPreview-8b98bdb4.png",
+            "versions": [
+                {
+                    "blob": "1e496a49452b715d1feca7c6191e02f75901f611",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.CircularWavyProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/CircularWavyProgressIndicatorPreview-f348cabe.png",
+            "versions": [
+                {
+                    "blob": "ad070da536d065c61854864d6ef10b23f2d55069",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/IndeterminateCircularProgressIndicatorPreview-7253d7ab.png",
+            "versions": [
+                {
+                    "blob": "347580410883f8510bf8bfa9762df9210f67704f",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
+        "samples-catalog/androidx.xr.glimmer.samples.CircularProgressIndicatorSamplesKt.IndeterminateCircularWavyProgressIndicatorPreview": {
+            "path": "renders/samples-catalog/IndeterminateCircularWavyProgressIndicatorPreview-2f3aefcc.png",
+            "versions": [
+                {
+                    "blob": "94fa967e6ae14ef3e0e9cd4309834e3682a2ce18",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                }
+            ],
+            "observations": 1,
+            "unstable": false,
+            "flapCount": 0
+        },
         "samples-catalog/androidx.xr.glimmer.samples.ColorsSamplesKt.ColorsPreview": {
             "path": "renders/samples-catalog/ColorsPreview-f3346277.png",
             "versions": [
+                {
+                    "blob": "10455341fad980c4c9f82529d4a1770691eca34f",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "d556f8fcbafd57680fe4bcd643991b92baeb02c6",
                     "commit": "31adad53c41f2865429d4182629d289881a4a75e",
@@ -1838,7 +1996,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 2,
+            "observations": 3,
             "unstable": false,
             "flapCount": 0
         },
@@ -1993,6 +2151,13 @@
             "path": "renders/samples-catalog/IconPreview-3f3cd948.png",
             "versions": [
                 {
+                    "blob": "473658d63f9710884e3cbb224c6de4023f3f4d66",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "f653df35a9dd155ffdf076f6f59b9e5c8cc417c8",
                     "commit": "5d8a7f1ee16a5af1d513ceabf2b8b54fd7369d17",
                     "date": "2026-10-02T09:35:56Z",
@@ -2000,7 +2165,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -2060,6 +2225,13 @@
             "path": "renders/samples-catalog/IndeterminateLinearProgressIndicatorPreview-50bec31f.png",
             "versions": [
                 {
+                    "blob": "4275d0155c5556386daa84e27c1a7bd2fa79effc",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "723e79e3913720f8f6a98aa76063df31b9e8751b",
                     "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
                     "date": "2026-12-03T09:04:39Z",
@@ -2067,7 +2239,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -2090,6 +2262,13 @@
             "path": "renders/samples-catalog/LinearProgressIndicatorPreview-bda2902a.png",
             "versions": [
                 {
+                    "blob": "d6547057b7f9fa9b079238257f9d6eb8357c03b9",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "22b0ef4957118709031fec89b0b85a9591ede9d0",
                     "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
                     "date": "2026-12-03T09:04:39Z",
@@ -2097,13 +2276,20 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
         "samples-catalog/androidx.xr.glimmer.samples.LinearProgressIndicatorSamplesKt.LinearWavyProgressIndicatorPreview": {
             "path": "renders/samples-catalog/LinearWavyProgressIndicatorPreview-2f316a92.png",
             "versions": [
+                {
+                    "blob": "72f0876b66c856cd552249d221dce812ee277a23",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
                 {
                     "blob": "dbd28851b6e363d347e0be1955f4a2f07e98fead",
                     "commit": "68c4864b29c8fd03e53642a42b6625e80f009624",
@@ -2112,7 +2298,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         },
@@ -2940,6 +3126,13 @@
             "path": "renders/samples-catalog/VoiceInputIndicatorSampleUsagePreview-1ff482ac.png",
             "versions": [
                 {
+                    "blob": "5e80e5fd8072afd6a47f754c09b086a0cb3dbebd",
+                    "commit": "28dd2e0b908f0c9a242831e5a83263ec576eb69d",
+                    "date": "2026-12-20T08:54:31Z",
+                    "sourceSha": "12a800be",
+                    "commits": 1
+                },
+                {
                     "blob": "2c785cd0f72e5c4087c659ece7472ae5b8444bc7",
                     "commit": "610e24870804a35eb2ee49f654e3a6c3ac538c10",
                     "date": "2026-10-06T21:07:03Z",
@@ -2947,7 +3140,7 @@
                     "commits": 1
                 }
             ],
-            "observations": 1,
+            "observations": 2,
             "unstable": false,
             "flapCount": 0
         }
