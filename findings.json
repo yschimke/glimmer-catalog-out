@@ -231,23 +231,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "default: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "default: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "default",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "685"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "922"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "default: 14.3% of pixels differ from reference",
+            "message": "default: 25.2% of pixels differ from reference",
             "detail": {
               "key": "default",
-              "score": "0.142878",
-              "diffPixels": "967"
+              "score": "0.251923",
+              "diffPixels": "1572"
             }
           },
           {
@@ -297,23 +297,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "pressed: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "pressed: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "pressed",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "3084"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "3007"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "pressed: 49.7% of pixels differ from reference",
+            "message": "pressed: 58.6% of pixels differ from reference",
             "detail": {
               "key": "pressed",
-              "score": "0.49734",
-              "diffPixels": "3366"
+              "score": "0.586058",
+              "diffPixels": "3657"
             }
           },
           {
@@ -341,23 +341,34 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: reference 141×62 vs candidate 141×72; compared over their 141×62 overlap, 13.9% of the frame uncovered",
+            "message": "Large-disabled: reference 130×57 vs candidate 130×72; compared over their 130×57 overlap, 20.8% of the frame uncovered",
             "detail": {
               "key": "Large-disabled",
               "dw": "0",
-              "dh": "-10",
-              "borderPixels": "1410",
-              "contentPixels": "1652"
+              "dh": "-15",
+              "borderPixels": "1950",
+              "contentPixels": "1562"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: 30.2% of pixels differ from reference",
+            "message": "Large-disabled: 1.9% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "Large-disabled",
-              "score": "0.301615",
-              "diffPixels": "3062"
+              "alphaLossRatio": "0.018758",
+              "alphaLossPixels": "139",
+              "alphaComparedPixels": "7410"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "Large-disabled: 37.5% of pixels differ from reference",
+            "detail": {
+              "key": "Large-disabled",
+              "score": "0.375214",
+              "diffPixels": "3512"
             }
           },
           {
@@ -637,23 +648,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "default: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "default: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "default",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "685"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "922"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "default: 14.3% of pixels differ from reference",
+            "message": "default: 25.2% of pixels differ from reference",
             "detail": {
               "key": "default",
-              "score": "0.142878",
-              "diffPixels": "967"
+              "score": "0.251923",
+              "diffPixels": "1572"
             }
           },
           {
@@ -703,23 +714,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "pressed: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "pressed: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "pressed",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "3084"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "3007"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "pressed: 49.7% of pixels differ from reference",
+            "message": "pressed: 58.6% of pixels differ from reference",
             "detail": {
               "key": "pressed",
-              "score": "0.49734",
-              "diffPixels": "3366"
+              "score": "0.586058",
+              "diffPixels": "3657"
             }
           },
           {
@@ -747,23 +758,34 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: reference 141×62 vs candidate 141×72; compared over their 141×62 overlap, 13.9% of the frame uncovered",
+            "message": "Large-disabled: reference 130×57 vs candidate 130×72; compared over their 130×57 overlap, 20.8% of the frame uncovered",
             "detail": {
               "key": "Large-disabled",
               "dw": "0",
-              "dh": "-10",
-              "borderPixels": "1410",
-              "contentPixels": "1652"
+              "dh": "-15",
+              "borderPixels": "1950",
+              "contentPixels": "1562"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: 30.2% of pixels differ from reference",
+            "message": "Large-disabled: 1.9% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "Large-disabled",
-              "score": "0.301615",
-              "diffPixels": "3062"
+              "alphaLossRatio": "0.018758",
+              "alphaLossPixels": "139",
+              "alphaComparedPixels": "7410"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "Large-disabled: 37.5% of pixels differ from reference",
+            "detail": {
+              "key": "Large-disabled",
+              "score": "0.375214",
+              "diffPixels": "3512"
             }
           },
           {
@@ -1073,23 +1095,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "default: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "default: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "default",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "685"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "922"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "default: 14.3% of pixels differ from reference",
+            "message": "default: 25.2% of pixels differ from reference",
             "detail": {
               "key": "default",
-              "score": "0.142878",
-              "diffPixels": "967"
+              "score": "0.251923",
+              "diffPixels": "1572"
             }
           },
           {
@@ -1139,23 +1161,23 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: reference 141×62 vs candidate 141×72; compared over their 141×62 overlap, 13.9% of the frame uncovered",
+            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: reference 130×57 vs candidate 130×72; compared over their 130×57 overlap, 20.8% of the frame uncovered",
             "detail": {
               "key": "cell-state-focused-size-large-toggle-true-40000113-4112",
               "dw": "0",
-              "dh": "-10",
-              "borderPixels": "1410",
-              "contentPixels": "6521"
+              "dh": "-15",
+              "borderPixels": "1950",
+              "contentPixels": "5525"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: 78.1% of pixels differ from reference",
+            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: 79.9% of pixels differ from reference",
             "detail": {
               "key": "cell-state-focused-size-large-toggle-true-40000113-4112",
-              "score": "0.781225",
-              "diffPixels": "7931"
+              "score": "0.798611",
+              "diffPixels": "7475"
             }
           },
           {
@@ -1205,23 +1227,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "disabled: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "disabled: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "disabled",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "554"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "691"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "disabled: 12.4% of pixels differ from reference",
+            "message": "disabled: 21.5% of pixels differ from reference",
             "detail": {
               "key": "disabled",
-              "score": "0.123522",
-              "diffPixels": "836"
+              "score": "0.214904",
+              "diffPixels": "1341"
             }
           },
           {
@@ -1293,23 +1315,34 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: reference 141×62 vs candidate 141×72; compared over their 141×62 overlap, 13.9% of the frame uncovered",
+            "message": "Large-disabled: reference 130×57 vs candidate 130×72; compared over their 130×57 overlap, 20.8% of the frame uncovered",
             "detail": {
               "key": "Large-disabled",
               "dw": "0",
-              "dh": "-10",
-              "borderPixels": "1410",
-              "contentPixels": "1652"
+              "dh": "-15",
+              "borderPixels": "1950",
+              "contentPixels": "1562"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: 30.2% of pixels differ from reference",
+            "message": "Large-disabled: 1.9% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "Large-disabled",
-              "score": "0.301615",
-              "diffPixels": "3062"
+              "alphaLossRatio": "0.018758",
+              "alphaLossPixels": "139",
+              "alphaComparedPixels": "7410"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "Large-disabled: 37.5% of pixels differ from reference",
+            "detail": {
+              "key": "Large-disabled",
+              "score": "0.375214",
+              "diffPixels": "3512"
             }
           },
           {
@@ -1641,23 +1674,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "default: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "default: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "default",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "685"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "922"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "default: 14.3% of pixels differ from reference",
+            "message": "default: 25.2% of pixels differ from reference",
             "detail": {
               "key": "default",
-              "score": "0.142878",
-              "diffPixels": "967"
+              "score": "0.251923",
+              "diffPixels": "1572"
             }
           },
           {
@@ -1707,23 +1740,23 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: reference 141×62 vs candidate 141×72; compared over their 141×62 overlap, 13.9% of the frame uncovered",
+            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: reference 130×57 vs candidate 130×72; compared over their 130×57 overlap, 20.8% of the frame uncovered",
             "detail": {
               "key": "cell-state-focused-size-large-toggle-true-40000113-4112",
               "dw": "0",
-              "dh": "-10",
-              "borderPixels": "1410",
-              "contentPixels": "6521"
+              "dh": "-15",
+              "borderPixels": "1950",
+              "contentPixels": "5525"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: 78.1% of pixels differ from reference",
+            "message": "cell-state-focused-size-large-toggle-true-40000113-4112: 79.9% of pixels differ from reference",
             "detail": {
               "key": "cell-state-focused-size-large-toggle-true-40000113-4112",
-              "score": "0.781225",
-              "diffPixels": "7931"
+              "score": "0.798611",
+              "diffPixels": "7475"
             }
           },
           {
@@ -1773,23 +1806,23 @@
           {
             "kind": "visual",
             "severity": "info",
-            "message": "disabled: reference and candidate differ slightly in size (141×46 vs 141×48); compared over their overlap",
+            "message": "disabled: reference and candidate differ slightly in size (130×43 vs 130×48); compared over their overlap",
             "detail": {
               "key": "disabled",
               "dw": "0",
-              "dh": "-2",
-              "borderPixels": "282",
-              "contentPixels": "554"
+              "dh": "-5",
+              "borderPixels": "650",
+              "contentPixels": "691"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "disabled: 12.4% of pixels differ from reference",
+            "message": "disabled: 21.5% of pixels differ from reference",
             "detail": {
               "key": "disabled",
-              "score": "0.123522",
-              "diffPixels": "836"
+              "score": "0.214904",
+              "diffPixels": "1341"
             }
           },
           {
@@ -1861,23 +1894,34 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: reference 141×62 vs candidate 141×72; compared over their 141×62 overlap, 13.9% of the frame uncovered",
+            "message": "Large-disabled: reference 130×57 vs candidate 130×72; compared over their 130×57 overlap, 20.8% of the frame uncovered",
             "detail": {
               "key": "Large-disabled",
               "dw": "0",
-              "dh": "-10",
-              "borderPixels": "1410",
-              "contentPixels": "1652"
+              "dh": "-15",
+              "borderPixels": "1950",
+              "contentPixels": "1562"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "Large-disabled: 30.2% of pixels differ from reference",
+            "message": "Large-disabled: 1.9% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "Large-disabled",
-              "score": "0.301615",
-              "diffPixels": "3062"
+              "alphaLossRatio": "0.018758",
+              "alphaLossPixels": "139",
+              "alphaComparedPixels": "7410"
+            }
+          },
+          {
+            "kind": "visual",
+            "severity": "warn",
+            "message": "Large-disabled: 37.5% of pixels differ from reference",
+            "detail": {
+              "key": "Large-disabled",
+              "score": "0.375214",
+              "diffPixels": "3512"
             }
           },
           {
@@ -2191,17 +2235,17 @@
               "dw": "0",
               "dh": "37",
               "borderPixels": "15540",
-              "contentPixels": "121527"
+              "contentPixels": "121362"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "default: 79.2% of pixels differ from reference",
+            "message": "default: 79.1% of pixels differ from reference",
             "detail": {
               "key": "default",
-              "score": "0.792112",
-              "diffPixels": "137067"
+              "score": "0.791158",
+              "diffPixels": "136902"
             }
           }
         ]
@@ -2449,17 +2493,17 @@
               "dw": "0",
               "dh": "37",
               "borderPixels": "15540",
-              "contentPixels": "121527"
+              "contentPixels": "121362"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "default: 79.2% of pixels differ from reference",
+            "message": "default: 79.1% of pixels differ from reference",
             "detail": {
               "key": "default",
-              "score": "0.792112",
-              "diffPixels": "137067"
+              "score": "0.791158",
+              "diffPixels": "136902"
             }
           }
         ]
@@ -4203,22 +4247,22 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-bottom-title-true-40000116-2522: 17.7% of aligned pixels are opaque in the reference but transparent in the candidate",
+            "message": "cell-list-index-bottom-title-true-40000116-2522: 17.9% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "cell-list-index-bottom-title-true-40000116-2522",
-              "alphaLossRatio": "0.176629",
-              "alphaLossPixels": "27003",
+              "alphaLossRatio": "0.179206",
+              "alphaLossPixels": "27397",
               "alphaComparedPixels": "152880"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-bottom-title-true-40000116-2522: 48.7% of pixels differ from reference",
+            "message": "cell-list-index-bottom-title-true-40000116-2522: 48.8% of pixels differ from reference",
             "detail": {
               "key": "cell-list-index-bottom-title-true-40000116-2522",
-              "score": "0.487206",
-              "diffPixels": "74484"
+              "score": "0.48767",
+              "diffPixels": "74555"
             }
           },
           {
@@ -4266,22 +4310,22 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-top-title-true-40000116-2394: 12.6% of aligned pixels are opaque in the reference but transparent in the candidate",
+            "message": "cell-list-index-top-title-true-40000116-2394: 12.8% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "cell-list-index-top-title-true-40000116-2394",
-              "alphaLossRatio": "0.125798",
-              "alphaLossPixels": "19232",
+              "alphaLossRatio": "0.128316",
+              "alphaLossPixels": "19617",
               "alphaComparedPixels": "152880"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-top-title-true-40000116-2394: 34.0% of pixels differ from reference",
+            "message": "cell-list-index-top-title-true-40000116-2394: 34.1% of pixels differ from reference",
             "detail": {
               "key": "cell-list-index-top-title-true-40000116-2394",
-              "score": "0.339861",
-              "diffPixels": "51958"
+              "score": "0.341104",
+              "diffPixels": "52148"
             }
           }
         ]
@@ -4661,22 +4705,22 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-bottom-title-true-40000116-2522: 17.7% of aligned pixels are opaque in the reference but transparent in the candidate",
+            "message": "cell-list-index-bottom-title-true-40000116-2522: 17.9% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "cell-list-index-bottom-title-true-40000116-2522",
-              "alphaLossRatio": "0.176629",
-              "alphaLossPixels": "27003",
+              "alphaLossRatio": "0.179206",
+              "alphaLossPixels": "27397",
               "alphaComparedPixels": "152880"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-bottom-title-true-40000116-2522: 48.7% of pixels differ from reference",
+            "message": "cell-list-index-bottom-title-true-40000116-2522: 48.8% of pixels differ from reference",
             "detail": {
               "key": "cell-list-index-bottom-title-true-40000116-2522",
-              "score": "0.487206",
-              "diffPixels": "74484"
+              "score": "0.48767",
+              "diffPixels": "74555"
             }
           },
           {
@@ -4724,22 +4768,22 @@
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-top-title-true-40000116-2394: 12.6% of aligned pixels are opaque in the reference but transparent in the candidate",
+            "message": "cell-list-index-top-title-true-40000116-2394: 12.8% of aligned pixels are opaque in the reference but transparent in the candidate",
             "detail": {
               "key": "cell-list-index-top-title-true-40000116-2394",
-              "alphaLossRatio": "0.125798",
-              "alphaLossPixels": "19232",
+              "alphaLossRatio": "0.128316",
+              "alphaLossPixels": "19617",
               "alphaComparedPixels": "152880"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-list-index-top-title-true-40000116-2394: 34.0% of pixels differ from reference",
+            "message": "cell-list-index-top-title-true-40000116-2394: 34.1% of pixels differ from reference",
             "detail": {
               "key": "cell-list-index-top-title-true-40000116-2394",
-              "score": "0.339861",
-              "diffPixels": "51958"
+              "score": "0.341104",
+              "diffPixels": "52148"
             }
           }
         ]
@@ -4915,17 +4959,17 @@
               "dw": "0",
               "dh": "4",
               "borderPixels": "1680",
-              "contentPixels": "3323"
+              "contentPixels": "3206"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "supporting-label: 13.5% of pixels differ from reference",
+            "message": "supporting-label: 13.2% of pixels differ from reference",
             "detail": {
               "key": "supporting-label",
-              "score": "0.135363",
-              "diffPixels": "5003"
+              "score": "0.132197",
+              "diffPixels": "4886"
             }
           },
           {
@@ -5123,17 +5167,17 @@
               "dw": "0",
               "dh": "4",
               "borderPixels": "1680",
-              "contentPixels": "3323"
+              "contentPixels": "3206"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "supporting-label: 13.5% of pixels differ from reference",
+            "message": "supporting-label: 13.2% of pixels differ from reference",
             "detail": {
               "key": "supporting-label",
-              "score": "0.135363",
-              "diffPixels": "5003"
+              "score": "0.132197",
+              "diffPixels": "4886"
             }
           },
           {
@@ -5416,17 +5460,17 @@
               "dw": "0",
               "dh": "-12",
               "borderPixels": "1920",
-              "contentPixels": "5075"
+              "contentPixels": "5184"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-type-home-40000042-4081: 78.1% of pixels differ from reference",
+            "message": "cell-type-home-40000042-4081: 79.3% of pixels differ from reference",
             "detail": {
               "key": "cell-type-home-40000042-4081",
-              "score": "0.780692",
-              "diffPixels": "6995"
+              "score": "0.792857",
+              "diffPixels": "7104"
             }
           }
         ]
@@ -5687,17 +5731,17 @@
               "dw": "0",
               "dh": "-12",
               "borderPixels": "1920",
-              "contentPixels": "5075"
+              "contentPixels": "5184"
             }
           },
           {
             "kind": "visual",
             "severity": "warn",
-            "message": "cell-type-home-40000042-4081: 78.1% of pixels differ from reference",
+            "message": "cell-type-home-40000042-4081: 79.3% of pixels differ from reference",
             "detail": {
               "key": "cell-type-home-40000042-4081",
-              "score": "0.780692",
-              "diffPixels": "6995"
+              "score": "0.792857",
+              "diffPixels": "7104"
             }
           }
         ]
