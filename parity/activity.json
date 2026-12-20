@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-19T00:55:54.361Z",
+  "generatedAt": "2026-12-20T05:01:33.665Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "acbf22cf49f5a7844ab7f82e4f12cd5297b22cdf",
+        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.8 (#104)",
+        "at": "2026-12-20T04:54:53Z",
+        "author": "renovate[bot]",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "d8d6fbe2203c02b3f3c72eb4afc2c5166b9a7e89",
         "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.30.6 (#103)",
@@ -178,30 +186,6 @@
         "sha": "b9661e1fcce155dd66b7163d7b7354002f85d7f0",
         "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.28.0 (#67)",
         "at": "2026-11-20T07:14:14Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "de4851e8ccf5345b849de0d6ddfab6f1e492fd45",
-        "subject": "fix(deps): update compose multiplatform to v1.12.2 (#47)",
-        "at": "2026-11-19T23:55:34Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "6bd8ffca6c88f40589d3fa573add240e35711a9a",
-        "subject": "feat: update Glimmer to 1.0.0-alpha22 and refresh vendored samples (#78)",
-        "at": "2026-11-19T22:54:02Z",
-        "author": "Yuri Schimke",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "dc6bbb40f8b5ada3026831d32f98b11f2e305397",
-        "subject": "chore(deps): update gradle to v9.9.2 (#79)",
-        "at": "2026-11-19T22:49:25Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
