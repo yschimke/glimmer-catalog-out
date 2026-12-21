@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-20T08:59:54.560Z",
+  "generatedAt": "2026-12-21T06:32:14.613Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
@@ -170,14 +170,6 @@
         "sha": "a7ae979702f3e536b4a9e1d978bccaba5228f0e1",
         "subject": "chore(deps): update dependency com.android.library to v9.5.0 (#64)",
         "at": "2026-11-21T10:32:58Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "4bcf600fdd3bdb4653ea22fef0bbaef4d5cfe123",
-        "subject": "chore(deps): update dependency java-jdk to v21.0.13+100000002.0.lts (#81)",
-        "at": "2026-11-20T12:57:24Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
