@@ -1,11 +1,19 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-21T06:32:14.613Z",
+  "generatedAt": "2026-12-26T14:13:56.670Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
     "ref": "main",
     "events": [
+      {
+        "sha": "1367c2bdddc1f09d916a9ea281c567f19491c4fe",
+        "subject": "ci: download Maven Central artifacts through the shared mirror (#106)",
+        "at": "2026-12-26T13:35:03Z",
+        "author": "Yuri Schimke",
+        "previewIds": [],
+        "components": []
+      },
       {
         "sha": "12a800be7a7857eca47c3942f52edf3b534621ee",
         "subject": "feat: update Glimmer, vendored CMP port, and samples to 1.0.0-alpha24 (#105)",
@@ -114,62 +122,6 @@
         "sha": "eba2966c76d1b7c3190fbe59e9dee26cdc386d60",
         "subject": "chore(deps): update dependency com.android.library to v9.5.3 (#88)",
         "at": "2026-11-27T02:29:58Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "8e4955d0e16e1dbe880c969b76f4ef32154630c6",
-        "subject": "fix(deps): update dependency org.robolectric:robolectric to v4.18.1 (#87)",
-        "at": "2026-11-25T20:40:25Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "72dd9ed624a3590cd2484e30a75ea18fa0fe953d",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.29.1 (#86)",
-        "at": "2026-11-24T15:58:53Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "030f0ddbd79355614c350bb0a22ed525137406f5",
-        "subject": "chore(deps): update amannn/action-semantic-pull-request action to v6.1.4 (#85)",
-        "at": "2026-11-24T15:58:44Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "aeca03c5f1958ec13cd3c70fa5a718a9b0b8bc39",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.29.0 (#84)",
-        "at": "2026-11-22T13:13:05Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "3e00f5b0fa10ae4b438bdd4f9e4eddccf2c644be",
-        "subject": "fix(deps): update dependency ee.schimke.composeai:compose-preview-daemon-bom to v3.28.2 (#83)",
-        "at": "2026-11-21T13:02:32Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "d0d8a446557bef97cf327654ccca633993a5420c",
-        "subject": "chore(deps): update amannn/action-semantic-pull-request action to v6.1.3 (#82)",
-        "at": "2026-11-21T10:33:43Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "a7ae979702f3e536b4a9e1d978bccaba5228f0e1",
-        "subject": "chore(deps): update dependency com.android.library to v9.5.0 (#64)",
-        "at": "2026-11-21T10:32:58Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
