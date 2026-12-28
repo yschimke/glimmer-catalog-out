@@ -1,6 +1,6 @@
 {
   "schema": "compose-preview-activity/v1",
-  "generatedAt": "2026-12-26T14:13:56.670Z",
+  "generatedAt": "2026-12-28T06:33:51.810Z",
   "windowDays": 30,
   "code": {
     "repo": "yschimke/glimmer-catalog",
@@ -106,22 +106,6 @@
         "sha": "74cb440c5916401b9721178a0b2f1245d23584d4",
         "subject": "chore(deps): update dependency com.ncorti.ktfmt.gradle to v0.29.0 (#90)",
         "at": "2026-11-30T06:43:09Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "7498fcd2702fd4e9a04581d9d590e0a0704abb05",
-        "subject": "chore(deps): update gradle to v9.9.3 (#89)",
-        "at": "2026-11-27T16:39:07Z",
-        "author": "renovate[bot]",
-        "previewIds": [],
-        "components": []
-      },
-      {
-        "sha": "eba2966c76d1b7c3190fbe59e9dee26cdc386d60",
-        "subject": "chore(deps): update dependency com.android.library to v9.5.3 (#88)",
-        "at": "2026-11-27T02:29:58Z",
         "author": "renovate[bot]",
         "previewIds": [],
         "components": []
